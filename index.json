@@ -1,0 +1,78 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "KG",
+  "name": "KG"
+ },
+ "at": "2026-12-09T19:48:57Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 50798,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 8786,
+   "bytes": 899794,
+   "south": 38.943,
+   "north": 40.6053
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 9366,
+   "bytes": 900067,
+   "south": 40.6053,
+   "north": 41.6335
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 8541,
+   "bytes": 899771,
+   "south": 41.6334,
+   "north": 42.5261
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 8718,
+   "bytes": 899755,
+   "south": 42.526,
+   "north": 42.8351
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 9062,
+   "bytes": 899891,
+   "south": 42.835,
+   "north": 42.8795
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 6325,
+   "bytes": 611461,
+   "south": 42.8794,
+   "north": 43.9227
+  }
+ ],
+ "bytes": 5110739,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 3848,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 3848,
+    "bytes": 395172,
+    "south": 39.1883,
+    "north": 43.2533
+   }
+  ],
+  "bytes": 395172
+ },
+ "repository": "civic-perks-osm-kg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
