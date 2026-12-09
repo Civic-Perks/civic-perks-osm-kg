@@ -2,12 +2,12 @@
  "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "KG",
-  "name": "KG"
+  "name": "Kyrgyzstan"
  },
  "at": "2026-12-09T19:48:57Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "count": 50798,
  "parts": [
   {
