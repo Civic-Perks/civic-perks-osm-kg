@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.85,"west":73.05,"north":41.86,"east":73.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4260952064",41.85669,73.05364,"","amenity/parking"],["way/426830400",41.85672,73.05366,"Стоянка дальнобойщиков","amenity/parking_space"]]}

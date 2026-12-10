@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.93,"west":74.74,"north":42.94,"east":74.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5300828749",42.93482,74.74791,"","amenity/parking"],["way/374902940",42.93512,74.7489,"ИК-50","amenity/prison"]]}

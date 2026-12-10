@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.3,"west":72.48,"north":41.31,"east":72.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/431005228",41.30261,72.48625,"ТЭЦ","landuse/industrial"],["way/1546779329",41.30472,72.48787,"ПС 35/6кВ кВ Сары-Бээ","power/substation"]]}

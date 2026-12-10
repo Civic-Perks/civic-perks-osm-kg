@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.79,"west":74.35,"north":42.8,"east":74.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4454822890",42.79885,74.3522,"","amenity/post_office"],["way/1546799649",42.79919,74.35943,"ПС 35/10 кВ Маловодное","power/substation"]]}

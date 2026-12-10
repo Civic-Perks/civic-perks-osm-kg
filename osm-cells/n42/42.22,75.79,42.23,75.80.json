@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.22,"west":75.79,"north":42.23,"east":75.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/243709185",42.22877,75.79159,"ГазпромНефть Азия","amenity/fuel"],["node/4525729590",42.22952,75.79245,"петроГАЗ","amenity/fuel"]]}

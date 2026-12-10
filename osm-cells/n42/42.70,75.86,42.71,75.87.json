@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.7,"west":75.86,"north":42.71,"east":75.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10314208907",42.70324,75.86271,"Асман ойл","amenity/fuel"],["way/1373509534",42.70451,75.86023,"ПС 35/6-10 кВ Жылтыр","power/substation"]]}

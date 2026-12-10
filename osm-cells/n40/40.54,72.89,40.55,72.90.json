@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.54,"west":72.89,"north":40.55,"east":72.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1257927288",40.54265,72.89761,"ПС 110/10 кВ Беш-Мойнок","power/substation"],["node/4814051724",40.54395,72.89541,"","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.26,"west":72.48,"north":40.27,"east":72.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6745745989",40.26672,72.48108,"","amenity/school"],["way/1575533172",40.26997,72.48983,"Ross Petrol","amenity/fuel"]]}
